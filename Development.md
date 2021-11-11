@@ -45,3 +45,17 @@ const MyComponent = ({ title }: MyComponentProps) => <h2>{ title }</h2>;
 
 export default MyComponent;
 ```
+
+## Workflows
+
+### Github Release Action
+
+The `Github Release Action` workflow is triggered once a new push on `master` happens. This will generate a new minor tag of the project, which will automatically be released.
+
+### Github Patch Action
+
+The `Github Patch Action` workflow is triggered once a new push on `develop` happens. This will generate a new patch tag of the project. This patch tag is not released.
+
+### Deployment
+
+The `Deployment` workflow can be triggered manually or with push to `master`. It will deploy a production-ready version of the project to the server.
