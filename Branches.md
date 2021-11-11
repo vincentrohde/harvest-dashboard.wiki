@@ -1,5 +1,3 @@
-# Branches
-
 ## master
 The `master` branch is used as the project's release branch. No development should happen here.
 
